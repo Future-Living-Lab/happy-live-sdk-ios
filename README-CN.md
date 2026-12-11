@@ -25,8 +25,8 @@ target 'YourApp' do
   use_frameworks!
 
   pod 'HappyLiveSDK',
-      :git => 'git@gitlab.alibaba-inc.com:happylive-open/happy-live-sdk-ios.git',
-      :tag => '0.1.0'
+      :git => 'git@github.com:Future-Living-Lab/happy-live-sdk-ios.git',
+      :tag => '0.1.1'
 end
 ```
 
