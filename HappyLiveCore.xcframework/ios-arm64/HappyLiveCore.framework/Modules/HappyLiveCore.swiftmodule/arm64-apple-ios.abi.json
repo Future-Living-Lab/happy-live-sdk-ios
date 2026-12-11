@@ -1,0 +1,1160 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "HappyLiveCore",
+    "printedName": "HappyLiveCore",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HappyLiveCore"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "HappyLiveLogLevel",
+        "printedName": "HappyLiveLogLevel",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "debug",
+            "printedName": "debug",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyLiveCore.HappyLiveLogLevel.Type) -> HappyLiveCore.HappyLiveLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HappyLiveLogLevel",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                    "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HappyLiveLogLevel",
+                        "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                        "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13HappyLiveCore0aB8LogLevelO5debugyA2CmF",
+            "mangledName": "$s13HappyLiveCore0aB8LogLevelO5debugyA2CmF",
+            "moduleName": "HappyLiveCore"
+          },
+          {
+            "kind": "Var",
+            "name": "info",
+            "printedName": "info",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyLiveCore.HappyLiveLogLevel.Type) -> HappyLiveCore.HappyLiveLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HappyLiveLogLevel",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                    "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HappyLiveLogLevel",
+                        "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                        "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13HappyLiveCore0aB8LogLevelO4infoyA2CmF",
+            "mangledName": "$s13HappyLiveCore0aB8LogLevelO4infoyA2CmF",
+            "moduleName": "HappyLiveCore"
+          },
+          {
+            "kind": "Var",
+            "name": "warning",
+            "printedName": "warning",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyLiveCore.HappyLiveLogLevel.Type) -> HappyLiveCore.HappyLiveLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HappyLiveLogLevel",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                    "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HappyLiveLogLevel",
+                        "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                        "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13HappyLiveCore0aB8LogLevelO7warningyA2CmF",
+            "mangledName": "$s13HappyLiveCore0aB8LogLevelO7warningyA2CmF",
+            "moduleName": "HappyLiveCore"
+          },
+          {
+            "kind": "Var",
+            "name": "error",
+            "printedName": "error",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyLiveCore.HappyLiveLogLevel.Type) -> HappyLiveCore.HappyLiveLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HappyLiveLogLevel",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                    "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HappyLiveLogLevel",
+                        "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                        "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13HappyLiveCore0aB8LogLevelO5erroryA2CmF",
+            "mangledName": "$s13HappyLiveCore0aB8LogLevelO5erroryA2CmF",
+            "moduleName": "HappyLiveCore"
+          },
+          {
+            "kind": "Function",
+            "name": "<",
+            "printedName": "<(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HappyLiveLogLevel",
+                "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                "usr": "s:13HappyLiveCore0aB8LogLevelO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HappyLiveLogLevel",
+                "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                "usr": "s:13HappyLiveCore0aB8LogLevelO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13HappyLiveCore0aB8LogLevelO1loiySbAC_ACtFZ",
+            "mangledName": "$s13HappyLiveCore0aB8LogLevelO1loiySbAC_ACtFZ",
+            "moduleName": "HappyLiveCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "HappyLiveCore.HappyLiveLogLevel?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HappyLiveLogLevel",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                    "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13HappyLiveCore0aB8LogLevelO8rawValueACSgSi_tcfc",
+            "mangledName": "$s13HappyLiveCore0aB8LogLevelO8rawValueACSgSi_tcfc",
+            "moduleName": "HappyLiveCore",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13HappyLiveCore0aB8LogLevelO8rawValueSivp",
+            "mangledName": "$s13HappyLiveCore0aB8LogLevelO8rawValueSivp",
+            "moduleName": "HappyLiveCore",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13HappyLiveCore0aB8LogLevelO8rawValueSivg",
+                "mangledName": "$s13HappyLiveCore0aB8LogLevelO8rawValueSivg",
+                "moduleName": "HappyLiveCore",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[HappyLiveCore.HappyLiveLogLevel]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "HappyLiveLogLevel",
+                    "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                    "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13HappyLiveCore0aB8LogLevelO8allCasesSayACGvpZ",
+            "mangledName": "$s13HappyLiveCore0aB8LogLevelO8allCasesSayACGvpZ",
+            "moduleName": "HappyLiveCore",
+            "static": true,
+            "implicit": true,
+            "declAttributes": [
+              "Nonisolated"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[HappyLiveCore.HappyLiveLogLevel]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HappyLiveLogLevel",
+                        "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                        "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13HappyLiveCore0aB8LogLevelO8allCasesSayACGvgZ",
+                "mangledName": "$s13HappyLiveCore0aB8LogLevelO8allCasesSayACGvgZ",
+                "moduleName": "HappyLiveCore",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13HappyLiveCore0aB8LogLevelO",
+        "mangledName": "$s13HappyLiveCore0aB8LogLevelO",
+        "moduleName": "HappyLiveCore",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Comparable",
+            "printedName": "Comparable",
+            "usr": "s:SL",
+            "mangledName": "$sSL"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[HappyLiveCore.HappyLiveLogLevel]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "HappyLiveLogLevel",
+                        "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                        "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LiveLogTag",
+        "printedName": "LiveLogTag",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "network",
+            "printedName": "network",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyLiveCore.LiveLogTag.Type) -> HappyLiveCore.LiveLogTag",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LiveLogTag",
+                    "printedName": "HappyLiveCore.LiveLogTag",
+                    "usr": "s:13HappyLiveCore0B6LogTagO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyLiveCore.LiveLogTag.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LiveLogTag",
+                        "printedName": "HappyLiveCore.LiveLogTag",
+                        "usr": "s:13HappyLiveCore0B6LogTagO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13HappyLiveCore0B6LogTagO7networkyA2CmF",
+            "mangledName": "$s13HappyLiveCore0B6LogTagO7networkyA2CmF",
+            "moduleName": "HappyLiveCore",
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "control",
+            "printedName": "control",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyLiveCore.LiveLogTag.Type) -> HappyLiveCore.LiveLogTag",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LiveLogTag",
+                    "printedName": "HappyLiveCore.LiveLogTag",
+                    "usr": "s:13HappyLiveCore0B6LogTagO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyLiveCore.LiveLogTag.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LiveLogTag",
+                        "printedName": "HappyLiveCore.LiveLogTag",
+                        "usr": "s:13HappyLiveCore0B6LogTagO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13HappyLiveCore0B6LogTagO7controlyA2CmF",
+            "mangledName": "$s13HappyLiveCore0B6LogTagO7controlyA2CmF",
+            "moduleName": "HappyLiveCore",
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "stream",
+            "printedName": "stream",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyLiveCore.LiveLogTag.Type) -> HappyLiveCore.LiveLogTag",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LiveLogTag",
+                    "printedName": "HappyLiveCore.LiveLogTag",
+                    "usr": "s:13HappyLiveCore0B6LogTagO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyLiveCore.LiveLogTag.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LiveLogTag",
+                        "printedName": "HappyLiveCore.LiveLogTag",
+                        "usr": "s:13HappyLiveCore0B6LogTagO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13HappyLiveCore0B6LogTagO6streamyA2CmF",
+            "mangledName": "$s13HappyLiveCore0B6LogTagO6streamyA2CmF",
+            "moduleName": "HappyLiveCore",
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "conversation",
+            "printedName": "conversation",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyLiveCore.LiveLogTag.Type) -> HappyLiveCore.LiveLogTag",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LiveLogTag",
+                    "printedName": "HappyLiveCore.LiveLogTag",
+                    "usr": "s:13HappyLiveCore0B6LogTagO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "HappyLiveCore.LiveLogTag.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LiveLogTag",
+                        "printedName": "HappyLiveCore.LiveLogTag",
+                        "usr": "s:13HappyLiveCore0B6LogTagO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13HappyLiveCore0B6LogTagO12conversationyA2CmF",
+            "mangledName": "$s13HappyLiveCore0B6LogTagO12conversationyA2CmF",
+            "moduleName": "HappyLiveCore",
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "HappyLiveCore.LiveLogTag?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LiveLogTag",
+                    "printedName": "HappyLiveCore.LiveLogTag",
+                    "usr": "s:13HappyLiveCore0B6LogTagO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13HappyLiveCore0B6LogTagO8rawValueACSgSS_tcfc",
+            "mangledName": "$s13HappyLiveCore0B6LogTagO8rawValueACSgSS_tcfc",
+            "moduleName": "HappyLiveCore",
+            "implicit": true,
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13HappyLiveCore0B6LogTagO8rawValueSSvp",
+            "mangledName": "$s13HappyLiveCore0B6LogTagO8rawValueSSvp",
+            "moduleName": "HappyLiveCore",
+            "implicit": true,
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13HappyLiveCore0B6LogTagO8rawValueSSvg",
+                "mangledName": "$s13HappyLiveCore0B6LogTagO8rawValueSSvg",
+                "moduleName": "HappyLiveCore",
+                "implicit": true,
+                "spi_group_names": [
+                  "HappyLiveInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13HappyLiveCore0B6LogTagO",
+        "mangledName": "$s13HappyLiveCore0B6LogTagO",
+        "moduleName": "HappyLiveCore",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl"
+        ],
+        "spi_group_names": [
+          "HappyLiveInternal"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "HappyLiveLog",
+        "printedName": "HappyLiveLog",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "setHandler",
+            "printedName": "setHandler(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((HappyLiveCore.HappyLiveLogLevel, Swift.String, Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(HappyLiveCore.HappyLiveLogLevel, Swift.String, Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(HappyLiveCore.HappyLiveLogLevel, Swift.String, Swift.String)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "HappyLiveLogLevel",
+                            "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                            "usr": "s:13HappyLiveCore0aB8LogLevelO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13HappyLiveCore0aB3LogO10setHandleryyyAA0abD5LevelO_S2StYbcSgFZ",
+            "mangledName": "$s13HappyLiveCore0aB3LogO10setHandleryyyAA0abD5LevelO_S2StYbcSgFZ",
+            "moduleName": "HappyLiveCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setMinimumLevel",
+            "printedName": "setMinimumLevel(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HappyLiveLogLevel",
+                "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                "usr": "s:13HappyLiveCore0aB8LogLevelO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13HappyLiveCore0aB3LogO15setMinimumLevelyyAA0abdG0OFZ",
+            "mangledName": "$s13HappyLiveCore0aB3LogO15setMinimumLevelyyAA0abdG0OFZ",
+            "moduleName": "HappyLiveCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isEnabled",
+            "printedName": "isEnabled(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HappyLiveLogLevel",
+                "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                "usr": "s:13HappyLiveCore0aB8LogLevelO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13HappyLiveCore0aB3LogO9isEnabledySbAA0abD5LevelOFZ",
+            "mangledName": "$s13HappyLiveCore0aB3LogO9isEnabledySbAA0abD5LevelOFZ",
+            "moduleName": "HappyLiveCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "SPIAccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "write",
+            "printedName": "write(_:tag:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "HappyLiveLogLevel",
+                "printedName": "HappyLiveCore.HappyLiveLogLevel",
+                "usr": "s:13HappyLiveCore0aB8LogLevelO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LiveLogTag",
+                "printedName": "HappyLiveCore.LiveLogTag",
+                "usr": "s:13HappyLiveCore0B6LogTagO"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> Swift.String",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13HappyLiveCore0aB3LogO5write_3tag_yAA0abD5LevelO_AA0bD3TagOSSyXKtFZ",
+            "mangledName": "$s13HappyLiveCore0aB3LogO5write_3tag_yAA0abD5LevelO_AA0bD3TagOSSyXKtFZ",
+            "moduleName": "HappyLiveCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "SPIAccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13HappyLiveCore0aB3LogO",
+        "mangledName": "$s13HappyLiveCore0aB3LogO",
+        "moduleName": "HappyLiveCore",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HappyLiveCore"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LiveURLSession",
+        "printedName": "LiveURLSession",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "make",
+            "printedName": "make(configure:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "URLSession",
+                "printedName": "Foundation.URLSession",
+                "usr": "c:objc(cs)NSURLSession"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Foundation.URLSessionConfiguration) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URLSessionConfiguration",
+                    "printedName": "Foundation.URLSessionConfiguration",
+                    "usr": "c:objc(cs)NSURLSessionConfiguration"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ],
+                "hasDefaultArg": true
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13HappyLiveCore0B10URLSessionO4make9configureSo12NSURLSessionCySo0G13ConfigurationCXE_tFZ",
+            "mangledName": "$s13HappyLiveCore0B10URLSessionO4make9configureSo12NSURLSessionCySo0G13ConfigurationCXE_tFZ",
+            "moduleName": "HappyLiveCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "make",
+            "printedName": "make(onWebSocketOpen:configure:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "URLSession",
+                "printedName": "Foundation.URLSession",
+                "usr": "c:objc(cs)NSURLSession"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Foundation.URLSessionConfiguration) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URLSessionConfiguration",
+                    "printedName": "Foundation.URLSessionConfiguration",
+                    "usr": "c:objc(cs)NSURLSessionConfiguration"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ],
+                "hasDefaultArg": true
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13HappyLiveCore0B10URLSessionO4make15onWebSocketOpen9configureSo12NSURLSessionCyyYbcSg_ySo0K13ConfigurationCXEtFZ",
+            "mangledName": "$s13HappyLiveCore0B10URLSessionO4make15onWebSocketOpen9configureSo12NSURLSessionCyyYbcSg_ySo0K13ConfigurationCXEtFZ",
+            "moduleName": "HappyLiveCore",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13HappyLiveCore0B10URLSessionO",
+        "mangledName": "$s13HappyLiveCore0B10URLSessionO",
+        "moduleName": "HappyLiveCore",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl"
+        ],
+        "spi_group_names": [
+          "HappyLiveInternal"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveCore\/Sources\/LiveLogging.swift",
+      "kind": "IntegerLiteral",
+      "offset": 108,
+      "length": 4,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveCore\/Sources\/LiveLogging.swift",
+      "kind": "IntegerLiteral",
+      "offset": 114,
+      "length": 7,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveCore\/Sources\/LiveLogging.swift",
+      "kind": "IntegerLiteral",
+      "offset": 123,
+      "length": 5,
+      "value": "3"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+framework module HappyLiveStreamMoQ {
+  header "HappyLiveStreamMoQ-Swift.h"
+  requires objc
+}

@@ -1,0 +1,4 @@
+framework module HappyLiveStream {
+  header "HappyLiveStream-Swift.h"
+  requires objc
+}

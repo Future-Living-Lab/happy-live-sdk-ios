@@ -1,0 +1,54 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name HappyLiveCore
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public enum HappyLiveLogLevel : Swift.Int, Swift.Comparable, Swift.CaseIterable, Swift.Sendable {
+  case debug, info, warning, error
+  public static func < (lhs: HappyLiveCore.HappyLiveLogLevel, rhs: HappyLiveCore.HappyLiveLogLevel) -> Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.Int)
+  #endif
+  public typealias AllCases = [HappyLiveCore.HappyLiveLogLevel]
+  public typealias RawValue = Swift.Int
+  nonisolated public static var allCases: [HappyLiveCore.HappyLiveLogLevel] {
+    get
+  }
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@_spi(HappyLiveInternal) public enum LiveLogTag : Swift.String {
+  @_spi(HappyLiveInternal) case network, control, stream, conversation
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(HappyLiveInternal) public typealias RawValue = Swift.String
+  @_spi(HappyLiveInternal) public var rawValue: Swift.String {
+    @_spi(HappyLiveInternal) get
+  }
+}
+public enum HappyLiveLog {
+  public typealias Handler = @Sendable (_ level: HappyLiveCore.HappyLiveLogLevel, _ tag: Swift.String, _ message: Swift.String) -> Swift.Void
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func setHandler(_ handler: HappyLiveCore.HappyLiveLog.Handler?)
+  #endif
+  public static func setMinimumLevel(_ level: HappyLiveCore.HappyLiveLogLevel)
+  @_spi(HappyLiveInternal) public static func isEnabled(_ level: HappyLiveCore.HappyLiveLogLevel) -> Swift.Bool
+  @_spi(HappyLiveInternal) public static func write(_ level: HappyLiveCore.HappyLiveLogLevel, tag: HappyLiveCore.LiveLogTag, _ message: @autoclosure () -> Swift.String)
+}
+@_spi(HappyLiveInternal) public enum LiveURLSession {
+  @_spi(HappyLiveInternal) public static func make(configure: (Foundation.URLSessionConfiguration) -> Swift.Void = { _ in }) -> Foundation.URLSession
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) public static func make(onWebSocketOpen: (@Sendable () -> Swift.Void)?, configure: (Foundation.URLSessionConfiguration) -> Swift.Void = { _ in }) -> Foundation.URLSession
+  #endif
+}
+extension HappyLiveCore.HappyLiveLogLevel : Swift.Hashable {}
+extension HappyLiveCore.HappyLiveLogLevel : Swift.RawRepresentable {}
+@_spi(HappyLiveInternal) extension HappyLiveCore.LiveLogTag : Swift.Equatable {}
+@_spi(HappyLiveInternal) extension HappyLiveCore.LiveLogTag : Swift.Hashable {}
+@_spi(HappyLiveInternal) extension HappyLiveCore.LiveLogTag : Swift.RawRepresentable {}

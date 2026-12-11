@@ -1,0 +1,252 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name HappyLiveSDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import CryptoKit
+import Foundation
+@_spi(HappyLiveInternal) import HappyLiveCore
+@_spi(HappyLiveInternal) import HappyLiveStream
+@_spi(HappyLiveInternal) import HappyLiveStreamMoQ
+import Network
+import Security
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+import zlib
+public enum LiveInput : Swift.Sendable {
+  case cameraAndMicrophone
+  case textOnly
+  public static func == (a: HappyLiveSDK.LiveInput, b: HappyLiveSDK.LiveInput) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers final public class HappyLiveClient : Swift.Sendable {
+  public static let version: Swift.String
+  convenience public init(configuration: HappyLiveSDK.HappyLiveConfiguration)
+  final public func updateToken(_ token: Swift.String)
+  @_spi(HappyLiveDiagnostics) @_Concurrency.MainActor public static var mediaEngineVersion: Swift.String {
+    @_spi(HappyLiveDiagnostics) get
+  }
+  @_Concurrency.MainActor final public func makeCall(input: HappyLiveSDK.LiveInput = .cameraAndMicrophone) -> HappyLiveSDK.LiveCall
+  @_spi(HappyLiveDiagnostics) @_Concurrency.MainActor final public func makeMediaProbeCall() -> HappyLiveSDK.LiveCall
+  final public func conversation(id: Swift.String) async throws -> HappyLiveSDK.LiveConversation
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func conversations(page: Swift.Int = 1, pageSize: Swift.Int = 20, status: Swift.String? = nil) async throws -> HappyLiveSDK.LiveConversationPage
+  #endif
+  final public func endConversation(id: Swift.String) async throws -> HappyLiveSDK.LiveConversation
+  final public func closeConversation(id: Swift.String) async throws -> HappyLiveSDK.LiveConversation
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class LiveCall {
+  @_Concurrency.MainActor final public var state: HappyLiveSDK.LiveCallState {
+    get
+  }
+  @_Concurrency.MainActor final public var controlState: HappyLiveSDK.LiveControlState {
+    get
+  }
+  @_Concurrency.MainActor final public var mediaState: HappyLiveSDK.LiveMediaState {
+    get
+  }
+  @_Concurrency.MainActor final public var conversation: HappyLiveSDK.LiveConversation? {
+    get
+  }
+  @_Concurrency.MainActor final public var conversationID: Swift.String? {
+    get
+  }
+  @_Concurrency.MainActor final public let events: _Concurrency.AsyncStream<HappyLiveSDK.LiveCallEvent>
+  @_Concurrency.MainActor final public var remoteVideoView: UIKit.UIView {
+    get
+  }
+  @_Concurrency.MainActor final public var localPreviewView: UIKit.UIView {
+    get
+  }
+  @objc deinit
+  @_Concurrency.MainActor final public func connect(ticket: HappyLiveSDK.LiveTicket) async throws
+  @_spi(HappyLiveDiagnostics) @_Concurrency.MainActor final public func requestDialCancellation() -> Swift.Bool
+  @_Concurrency.MainActor final public func sendText(_ content: Swift.String) async throws
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveDiagnostics) @_Concurrency.MainActor final public func sendText(_ content: Swift.String, onRejectionMessage: ((Swift.String) -> Swift.Void)?) async throws
+  #endif
+  @discardableResult
+  @_Concurrency.MainActor final public func refreshConversation() async throws -> HappyLiveSDK.LiveConversation
+  @_Concurrency.MainActor final public func end() async throws -> HappyLiveSDK.LiveEnd
+  @_Concurrency.MainActor final public func release() throws
+  @_Concurrency.MainActor final public func setMicrophoneEnabled(_ enabled: Swift.Bool) throws
+  @_Concurrency.MainActor final public func setCameraEnabled(_ enabled: Swift.Bool) throws
+  @_Concurrency.MainActor final public func switchCamera() throws
+  @_Concurrency.MainActor final public func setPlaybackVolume(_ volume: Swift.Float) throws
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor final public func bindRemoteVideo(to view: UIKit.UIView?) throws
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency.MainActor final public func bindLocalPreview(to view: UIKit.UIView?) throws
+  #endif
+  @_spi(HappyLiveDiagnostics) @_Concurrency.MainActor final public func pushProbeAudio(_ pcm: Foundation.Data) throws
+  @_spi(HappyLiveDiagnostics) @_Concurrency.MainActor final public func showProbeColor(red: Swift.UInt8, green: Swift.UInt8, blue: Swift.UInt8) throws
+}
+public typealias HappyLiveLog = HappyLiveCore.HappyLiveLog
+public typealias HappyLiveLogLevel = HappyLiveCore.HappyLiveLogLevel
+public struct HappyLiveConfiguration : Swift.Sendable {
+  public let apiHost: Swift.String
+  public let model: Swift.String
+  @_spi(HappyLiveDiagnostics) public let conversationsURL: Foundation.URL
+  public init(apiHost: Swift.String, model: Swift.String) throws
+  public init(apiUrl: Swift.String, gatewayRoute: Swift.String, model: Swift.String) throws
+}
+public struct LiveTicket : Swift.Sendable, Swift.CustomStringConvertible, Swift.CustomReflectable {
+  public let conversationID: Swift.String
+  public init(conversationID: Swift.String, value: Swift.String)
+  public var description: Swift.String {
+    get
+  }
+  public var customMirror: Swift.Mirror {
+    get
+  }
+}
+public struct LiveConversation : Swift.Decodable, Swift.Equatable, Swift.Sendable {
+  public let conversationID: Swift.String
+  public let status: Swift.String
+  public let model: Swift.String?
+  public let aspectRatio: Swift.String?
+  public let resolution: Swift.String?
+  public let modelReady: Swift.Bool?
+  public let mediaReady: Swift.Bool?
+  public let createdAt: Swift.String?
+  public let startedAt: Swift.String?
+  public let closedAt: Swift.String?
+  public let closeReason: Swift.String?
+  public let lastEnteredAt: Swift.String?
+  public let lastEndedAt: Swift.String?
+  public let lastEndReason: Swift.String?
+  public let lastErrorCode: Swift.String?
+  public let lastErrorMessage: Swift.String?
+  public init(from decoder: any Swift.Decoder) throws
+  public static func == (a: HappyLiveSDK.LiveConversation, b: HappyLiveSDK.LiveConversation) -> Swift.Bool
+}
+public struct LiveConversationPage : Swift.Decodable, Swift.Equatable, Swift.Sendable {
+  public struct Pagination : Swift.Decodable, Swift.Equatable, Swift.Sendable {
+    public let page: Swift.Int
+    public let pageSize: Swift.Int
+    public let total: Swift.Int
+    public let hasMore: Swift.Bool
+    public static func == (a: HappyLiveSDK.LiveConversationPage.Pagination, b: HappyLiveSDK.LiveConversationPage.Pagination) -> Swift.Bool
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public let items: [HappyLiveSDK.LiveConversation]
+  public let pagination: HappyLiveSDK.LiveConversationPage.Pagination
+  public static func == (a: HappyLiveSDK.LiveConversationPage, b: HappyLiveSDK.LiveConversationPage) -> Swift.Bool
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct LiveEnd : Swift.Equatable, Swift.Sendable {
+  public let reason: Swift.String
+  public let status: Swift.String
+  public let endedAt: Swift.String?
+  public let errorCode: Swift.String?
+  public var diagnosticSummary: Swift.String {
+    get
+  }
+  public static func == (a: HappyLiveSDK.LiveEnd, b: HappyLiveSDK.LiveEnd) -> Swift.Bool
+}
+public struct LiveText : Swift.Equatable, Swift.Sendable, Swift.CustomStringConvertible, Swift.CustomReflectable {
+  public let utteranceID: Swift.String
+  public let kind: Swift.String
+  public let timestampMilliseconds: Swift.Int64
+  public let delta: Swift.String?
+  public var description: Swift.String {
+    get
+  }
+  public var customMirror: Swift.Mirror {
+    get
+  }
+  public static func == (a: HappyLiveSDK.LiveText, b: HappyLiveSDK.LiveText) -> Swift.Bool
+}
+public enum LiveCallState : Swift.String, Swift.Equatable, Swift.Sendable {
+  case idle, entering, connecting, ready, ending, ended, failed, released
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public enum LiveControlState : Swift.String, Swift.Equatable, Swift.Sendable {
+  case connecting, authenticated, reconnecting, disconnected
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public enum LiveMediaState : Swift.String, Swift.Equatable, Swift.Sendable {
+  case connecting, connected, disconnected
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public enum LiveCallEvent : Swift.Equatable, Swift.Sendable {
+  case state(HappyLiveSDK.LiveCallState)
+  case control(HappyLiveSDK.LiveControlState)
+  case media(HappyLiveSDK.LiveMediaState)
+  case conversation(HappyLiveSDK.LiveConversation, contextReset: Swift.Bool)
+  case firstVideo(width: Swift.Int, height: Swift.Int)
+  case firstAudio
+  case text(HappyLiveSDK.LiveText)
+  case ended(HappyLiveSDK.LiveEnd)
+  case issue(HappyLiveSDK.HappyLiveError)
+  case eventsDropped
+  public static func == (a: HappyLiveSDK.LiveCallEvent, b: HappyLiveSDK.LiveCallEvent) -> Swift.Bool
+}
+public enum LiveOperation : Swift.String, Swift.Equatable, Swift.Sendable {
+  case enter, start, sendText, end, closeConversation, connectMedia
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public enum HappyLiveError : Swift.Error, Foundation.LocalizedError, Swift.Equatable, Swift.Sendable {
+  case invalidConfiguration
+  case invalidInput(Swift.String)
+  case invalidState
+  case invalidResponse
+  case tokenMissing
+  case tokenInvalid
+  case transport
+  case controlUnavailable
+  case outcomeUnknown(HappyLiveSDK.LiveOperation)
+  case server(code: Swift.String, httpStatus: Swift.Int?, requestID: Swift.String?)
+  case mediaBusy
+  case mediaUnavailable(Swift.String)
+  case media(operation: Swift.String, code: Swift.Int)
+  case ended(HappyLiveSDK.LiveEnd)
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var errorDescription: Swift.String? {
+    get
+  }
+  #endif
+  public static func == (a: HappyLiveSDK.HappyLiveError, b: HappyLiveSDK.HappyLiveError) -> Swift.Bool
+}
+extension HappyLiveSDK.LiveInput : Swift.Equatable {}
+extension HappyLiveSDK.LiveInput : Swift.Hashable {}
+extension HappyLiveSDK.LiveCall : Swift.Sendable {}
+extension HappyLiveSDK.LiveCallState : Swift.Hashable {}
+extension HappyLiveSDK.LiveCallState : Swift.RawRepresentable {}
+extension HappyLiveSDK.LiveControlState : Swift.Hashable {}
+extension HappyLiveSDK.LiveControlState : Swift.RawRepresentable {}
+extension HappyLiveSDK.LiveMediaState : Swift.Hashable {}
+extension HappyLiveSDK.LiveMediaState : Swift.RawRepresentable {}
+extension HappyLiveSDK.LiveOperation : Swift.Hashable {}
+extension HappyLiveSDK.LiveOperation : Swift.RawRepresentable {}

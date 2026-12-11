@@ -1,0 +1,146 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name HappyLiveStream
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import Foundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_spi(HappyLiveInternal) public struct RelayRoute : Swift.Equatable, Swift.Sendable {
+  @_spi(HappyLiveInternal) public let host: Swift.String
+  @_spi(HappyLiveInternal) public let port: Swift.Int
+  @_spi(HappyLiveInternal) public let index: Swift.Int
+  @_spi(HappyLiveInternal) public init(host: Swift.String, port: Swift.Int, index: Swift.Int)
+  @_spi(HappyLiveInternal) public static func == (a: HappyLiveStream.RelayRoute, b: HappyLiveStream.RelayRoute) -> Swift.Bool
+}
+@_spi(HappyLiveInternal) public struct LiveRelay : Swift.Sendable, Swift.CustomStringConvertible, Swift.CustomReflectable {
+  @_spi(HappyLiveInternal) public let id: Swift.String
+  @_spi(HappyLiveInternal) public let token: Swift.String
+  @_spi(HappyLiveInternal) public let fingerprint: Swift.String
+  @_spi(HappyLiveInternal) public let workspaceHash: Swift.String
+  @_spi(HappyLiveInternal) public let routes: [HappyLiveStream.RelayRoute]
+  @_spi(HappyLiveInternal) public let sendAudio: Swift.Bool
+  @_spi(HappyLiveInternal) public let sendVideo: Swift.Bool
+  @_spi(HappyLiveInternal) public let receiveAudio: Swift.Bool
+  @_spi(HappyLiveInternal) public let receiveVideo: Swift.Bool
+  @_spi(HappyLiveInternal) public let inputWidth: Swift.Int
+  @_spi(HappyLiveInternal) public let inputHeight: Swift.Int
+  @_spi(HappyLiveInternal) public let outputWidth: Swift.Int?
+  @_spi(HappyLiveInternal) public let outputHeight: Swift.Int?
+  @_spi(HappyLiveInternal) public let aspectRatio: Swift.Double?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) public init(id: Swift.String, token: Swift.String, fingerprint: Swift.String, workspaceHash: Swift.String, routes: [HappyLiveStream.RelayRoute], sendAudio: Swift.Bool, sendVideo: Swift.Bool, receiveAudio: Swift.Bool, receiveVideo: Swift.Bool, inputWidth: Swift.Int, inputHeight: Swift.Int, outputWidth: Swift.Int?, outputHeight: Swift.Int?, aspectRatio: Swift.Double?)
+  #endif
+  @_spi(HappyLiveInternal) public var description: Swift.String {
+    @_spi(HappyLiveInternal) get
+  }
+  @_spi(HappyLiveInternal) public var customMirror: Swift.Mirror {
+    @_spi(HappyLiveInternal) get
+  }
+}
+@_spi(HappyLiveInternal) public struct LiveMediaSettings : Swift.Equatable, Swift.Sendable {
+  @_spi(HappyLiveInternal) public var microphone: Swift.Bool
+  @_spi(HappyLiveInternal) public var camera: Swift.Bool
+  @_spi(HappyLiveInternal) public var frontCamera: Swift.Bool
+  @_spi(HappyLiveInternal) public var volume: Swift.Float
+  @_spi(HappyLiveInternal) public var diagnosticsEnabled: Swift.Bool
+  @_spi(HappyLiveInternal) public let textOnly: Swift.Bool
+  @_spi(HappyLiveInternal) public let external: Swift.Bool
+  @_spi(HappyLiveInternal) public init(microphone: Swift.Bool, camera: Swift.Bool, textOnly: Swift.Bool, external: Swift.Bool = false)
+  @_spi(HappyLiveInternal) public static func == (a: HappyLiveStream.LiveMediaSettings, b: HappyLiveStream.LiveMediaSettings) -> Swift.Bool
+}
+@_spi(HappyLiveInternal) public enum LiveStreamEvent : Swift.Sendable {
+  @_spi(HappyLiveInternal) case prepared
+  @_spi(HappyLiveInternal) case connected
+  @_spi(HappyLiveInternal) case disconnected
+  @_spi(HappyLiveInternal) case firstVideo(width: Swift.Int, height: Swift.Int)
+  @_spi(HappyLiveInternal) case firstAudio
+  @_spi(HappyLiveInternal) case diagnostics(Swift.String)
+  @_spi(HappyLiveInternal) case deviceState(HappyLiveStream.LiveStreamDevice, HappyLiveStream.LiveStreamDeviceState)
+  @_spi(HappyLiveInternal) case deviceIssue(operation: Swift.String, code: Swift.Int)
+  @_spi(HappyLiveInternal) case failed(operation: Swift.String, code: Swift.Int)
+}
+@_spi(HappyLiveInternal) public enum LiveStreamDevice : Swift.String, Swift.Sendable {
+  @_spi(HappyLiveInternal) case camera, microphone
+  @_spi(HappyLiveInternal) case playback
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(HappyLiveInternal) public typealias RawValue = Swift.String
+  @_spi(HappyLiveInternal) public var rawValue: Swift.String {
+    @_spi(HappyLiveInternal) get
+  }
+}
+@_spi(HappyLiveInternal) public enum LiveStreamDeviceState : Swift.String, Swift.Sendable {
+  @_spi(HappyLiveInternal) case starting, started, stopping, stopped, failed
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(HappyLiveInternal) public typealias RawValue = Swift.String
+  @_spi(HappyLiveInternal) public var rawValue: Swift.String {
+    @_spi(HappyLiveInternal) get
+  }
+}
+@_spi(HappyLiveInternal) public enum LiveStreamError : Swift.Error {
+  @_spi(HappyLiveInternal) case busy
+  @_spi(HappyLiveInternal) case unavailable(Swift.String)
+  @_spi(HappyLiveInternal) case native(operation: Swift.String, code: Swift.Int)
+}
+@_spi(HappyLiveInternal) public struct LiveStreamCleanup {
+  @_spi(HappyLiveInternal) public let resource: Swift.String
+  @_spi(HappyLiveInternal) public let step: Swift.String
+  @_spi(HappyLiveInternal) public let name: Swift.String?
+  @_spi(HappyLiveInternal) public let startedAt: Dispatch.DispatchTime
+  @_spi(HappyLiveInternal) public let error: HappyLiveStream.LiveStreamError?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) public init(resource: Swift.String, step: Swift.String, name: Swift.String? = nil, startedAt: Dispatch.DispatchTime, error: HappyLiveStream.LiveStreamError? = nil)
+  #endif
+}
+@_spi(HappyLiveInternal) @_Concurrency.MainActor public protocol LiveStreamEngine : AnyObject {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor var onEvent: (@_Concurrency.MainActor (HappyLiveStream.LiveStreamEvent) -> Swift.Void)? { get set }
+  #endif
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor func reserve() throws
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor func connect(_ relay: HappyLiveStream.LiveRelay, settings: HappyLiveStream.LiveMediaSettings) throws
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor func update(_ settings: HappyLiveStream.LiveMediaSettings) throws
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor func bindRemote(_ view: UIKit.UIView?) throws
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor func bindPreview(_ view: UIKit.UIView?) throws
+  #endif
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor func pushProbeAudio(_ pcm: Foundation.Data) throws
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor func showProbeColor(red: Swift.UInt8, green: Swift.UInt8, blue: Swift.UInt8) throws
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor func stop() throws
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor func stop(reporting: (HappyLiveStream.LiveStreamCleanup) -> Swift.Void) throws
+}
+@_spi(HappyLiveInternal) extension HappyLiveStream.LiveStreamEngine {
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor public func stop(reporting: (HappyLiveStream.LiveStreamCleanup) -> Swift.Void) throws
+}
+@_spi(HappyLiveInternal) @objc @_inheritsConvenienceInitializers @_Concurrency.MainActor final public class StreamRenderView : UIKit.UIView {
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor final public let canvas: UIKit.UIView
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor final public var onReadyChanged: ((UIKit.UIView?) -> Swift.Void)? {
+    @_spi(HappyLiveInternal) get
+    @_spi(HappyLiveInternal) set
+  }
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor final public var aspectRatio: CoreFoundation.CGFloat? {
+    @_spi(HappyLiveInternal) get
+    @_spi(HappyLiveInternal) set
+  }
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor @objc override dynamic public init(frame: CoreFoundation.CGRect)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(HappyLiveInternal) @available(*, unavailable)
+  @_Concurrency.MainActor @objc required dynamic public init?(coder: Foundation.NSCoder)
+  #endif
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor @objc override final public func didMoveToWindow()
+  @_spi(HappyLiveInternal) @_Concurrency.MainActor @objc override final public func layoutSubviews()
+  @_spi(HappyLiveInternal) @objc deinit
+}
+@_spi(HappyLiveInternal) extension HappyLiveStream.LiveStreamDevice : Swift.Equatable {}
+@_spi(HappyLiveInternal) extension HappyLiveStream.LiveStreamDevice : Swift.Hashable {}
+@_spi(HappyLiveInternal) extension HappyLiveStream.LiveStreamDevice : Swift.RawRepresentable {}
+@_spi(HappyLiveInternal) extension HappyLiveStream.LiveStreamDeviceState : Swift.Equatable {}
+@_spi(HappyLiveInternal) extension HappyLiveStream.LiveStreamDeviceState : Swift.Hashable {}
+@_spi(HappyLiveInternal) extension HappyLiveStream.LiveStreamDeviceState : Swift.RawRepresentable {}

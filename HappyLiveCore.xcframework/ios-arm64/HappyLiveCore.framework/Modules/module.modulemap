@@ -1,0 +1,4 @@
+framework module HappyLiveCore {
+  header "HappyLiveCore-Swift.h"
+  requires objc
+}

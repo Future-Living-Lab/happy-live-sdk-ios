@@ -1,0 +1,842 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "HappyLiveStreamMoQ",
+    "printedName": "HappyLiveStreamMoQ",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "AoqClientSdk",
+        "printedName": "AoqClientSdk",
+        "declKind": "Import",
+        "moduleName": "HappyLiveStreamMoQ",
+        "declAttributes": [
+          "ImplementationOnly"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HappyLiveStreamMoQ"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyLiveStream",
+        "printedName": "HappyLiveStream",
+        "declKind": "Import",
+        "moduleName": "HappyLiveStreamMoQ",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "HappyLiveStreamMoQ"
+      },
+      {
+        "kind": "Import",
+        "name": "AoqClientSdk",
+        "printedName": "AoqClientSdk",
+        "declKind": "Import",
+        "moduleName": "HappyLiveStreamMoQ",
+        "declAttributes": [
+          "ImplementationOnly"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "HappyLiveStreamMoQ"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "HappyLiveStreamMoQ"
+      },
+      {
+        "kind": "Import",
+        "name": "HappyLiveStream",
+        "printedName": "HappyLiveStream",
+        "declKind": "Import",
+        "moduleName": "HappyLiveStreamMoQ",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "MoQStreamEngine",
+        "printedName": "MoQStreamEngine",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "onEvent",
+            "printedName": "onEvent",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((HappyLiveStream.LiveStreamEvent) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(HappyLiveStream.LiveStreamEvent) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LiveStreamEvent",
+                        "printedName": "HappyLiveStream.LiveStreamEvent",
+                        "usr": "s:15HappyLiveStream0bC5EventO"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC7onEventy0abC00bcH0OScMYccSgvp",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC7onEventy0abC00bcH0OScMYccSgvp",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((HappyLiveStream.LiveStreamEvent) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(HappyLiveStream.LiveStreamEvent) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "LiveStreamEvent",
+                            "printedName": "HappyLiveStream.LiveStreamEvent",
+                            "usr": "s:15HappyLiveStream0bC5EventO"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC7onEventy0abC00bcH0OScMYccSgvg",
+                "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC7onEventy0abC00bcH0OScMYccSgvg",
+                "moduleName": "HappyLiveStreamMoQ",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "HappyLiveInternal"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((HappyLiveStream.LiveStreamEvent) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(HappyLiveStream.LiveStreamEvent) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "LiveStreamEvent",
+                            "printedName": "HappyLiveStream.LiveStreamEvent",
+                            "usr": "s:15HappyLiveStream0bC5EventO"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC7onEventy0abC00bcH0OScMYccSgvs",
+                "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC7onEventy0abC00bcH0OScMYccSgvs",
+                "moduleName": "HappyLiveStreamMoQ",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "HappyLiveInternal"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC7onEventy0abC00bcH0OScMYccSgvM",
+                "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC7onEventy0abC00bcH0OScMYccSgvM",
+                "moduleName": "HappyLiveStreamMoQ",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "HappyLiveInternal"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "MoQStreamEngine",
+                "printedName": "HappyLiveStreamMoQ.MoQStreamEngine",
+                "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineCACycfc",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineCACycfc",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "version",
+            "printedName": "version",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC7versionSSvpZ",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC7versionSSvpZ",
+            "moduleName": "HappyLiveStreamMoQ",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC7versionSSvgZ",
+                "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC7versionSSvgZ",
+                "moduleName": "HappyLiveStreamMoQ",
+                "static": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "HappyLiveInternal"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "reserve",
+            "printedName": "reserve()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC7reserveyyKF",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC7reserveyyKF",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "connect",
+            "printedName": "connect(_:settings:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LiveRelay",
+                "printedName": "HappyLiveStream.LiveRelay",
+                "usr": "s:15HappyLiveStream0B5RelayV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LiveMediaSettings",
+                "printedName": "HappyLiveStream.LiveMediaSettings",
+                "usr": "s:15HappyLiveStream0B13MediaSettingsV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC7connect_8settingsy0abC00B5RelayV_AF0B13MediaSettingsVtKF",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC7connect_8settingsy0abC00B5RelayV_AF0B13MediaSettingsVtKF",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "update",
+            "printedName": "update(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LiveMediaSettings",
+                "printedName": "HappyLiveStream.LiveMediaSettings",
+                "usr": "s:15HappyLiveStream0B13MediaSettingsV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC6updateyy0abC00B13MediaSettingsVKF",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC6updateyy0abC00B13MediaSettingsVKF",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "bindRemote",
+            "printedName": "bindRemote(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC10bindRemoteyySo6UIViewCSgKF",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC10bindRemoteyySo6UIViewCSgKF",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "bindPreview",
+            "printedName": "bindPreview(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIView",
+                    "printedName": "UIKit.UIView",
+                    "usr": "c:objc(cs)UIView"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC11bindPreviewyySo6UIViewCSgKF",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC11bindPreviewyySo6UIViewCSgKF",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "pushProbeAudio",
+            "printedName": "pushProbeAudio(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC14pushProbeAudioyy10Foundation4DataVKF",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC14pushProbeAudioyy10Foundation4DataVKF",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "showProbeColor",
+            "printedName": "showProbeColor(red:green:blue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt8",
+                "printedName": "Swift.UInt8",
+                "usr": "s:s5UInt8V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt8",
+                "printedName": "Swift.UInt8",
+                "usr": "s:s5UInt8V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt8",
+                "printedName": "Swift.UInt8",
+                "usr": "s:s5UInt8V"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC14showProbeColor3red5green4blueys5UInt8V_A2ItKF",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC14showProbeColor3red5green4blueys5UInt8V_A2ItKF",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stop",
+            "printedName": "stop()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC4stopyyKF",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC4stopyyKF",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stop",
+            "printedName": "stop(reporting:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(HappyLiveStream.LiveStreamCleanup) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LiveStreamCleanup",
+                    "printedName": "HappyLiveStream.LiveStreamCleanup",
+                    "usr": "s:15HappyLiveStream0bC7CleanupV"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC4stop9reportingyy0abC00bC7CleanupVXE_tKF",
+            "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC4stop9reportingyy0abC00bC7CleanupVXE_tKF",
+            "moduleName": "HappyLiveStreamMoQ",
+            "declAttributes": [
+              "Custom",
+              "Final",
+              "AccessControl"
+            ],
+            "spi_group_names": [
+              "HappyLiveInternal"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:18HappyLiveStreamMoQ0D13QStreamEngineC",
+        "mangledName": "$s18HappyLiveStreamMoQ0D13QStreamEngineC",
+        "moduleName": "HappyLiveStreamMoQ",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "SPIAccessControl",
+          "Custom"
+        ],
+        "spi_group_names": [
+          "HappyLiveInternal"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "LiveStreamEngine",
+            "printedName": "LiveStreamEngine",
+            "usr": "s:15HappyLiveStream0bC6EngineP",
+            "mangledName": "$s15HappyLiveStream0bC6EngineP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQCallbacks.swift",
+      "kind": "IntegerLiteral",
+      "offset": 695,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQCallbacks.swift",
+      "kind": "BooleanLiteral",
+      "offset": 725,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQCallbacks.swift",
+      "kind": "BooleanLiteral",
+      "offset": 759,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQCallbacks.swift",
+      "kind": "IntegerLiteral",
+      "offset": 805,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQCallbacks.swift",
+      "kind": "IntegerLiteral",
+      "offset": 888,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQCallbacks.swift",
+      "kind": "IntegerLiteral",
+      "offset": 936,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQCallbacks.swift",
+      "kind": "IntegerLiteral",
+      "offset": 979,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "StringLiteral",
+      "offset": 513,
+      "length": 27,
+      "value": "\"happy-live-external-audio\""
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 589,
+      "length": 3,
+      "value": "640"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 846,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 883,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 924,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 964,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1012,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1049,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1143,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1279,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1315,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "Array",
+      "offset": 1451,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/yuanzhan\/.emas\/build\/60996220\/workspace\/HappyLiveStreamMoQ\/Sources\/MoQStreamEngine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 24162,
+      "length": 5,
+      "value": "false"
+    }
+  ]
+}
